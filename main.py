@@ -274,7 +274,8 @@ async def need_help(interaction: discord.Interaction):
     view = MyView()
     await interaction.response.send_message(
         "Welcome to the Customer Service bot for \n 'Semua Bisa Kamu Beli', powered with CSC17 by signality",
-        view=view
+        view=view,
+        ephemeral=True
     )
 
 if __name__ == "__main__":
